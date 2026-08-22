@@ -40,7 +40,7 @@
   
 
 
-<div align="center"> names triple. im interested in digital illustration, minerals, color green and music especially music sang by coughing robots</div>
+<div align="center"> names triple. im interested in digital illustration, minerals and music especially music sang by coughing robots</div>
                                                                                                                    
 
 
@@ -52,8 +52,13 @@
 <img width="88" height="31" alt="angelgirl134123" src="https://github.com/user-attachments/assets/6e64d7a9-ae67-4cfb-8cbe-b49cd9c8809e" />
 <img width="88" height="31" alt="konko" src="https://github.com/user-attachments/assets/d34249b0-c3f7-4607-a555-f2a40f878b5d" />
 <img width="88" height="31" alt="flowers" src="https://github.com/user-attachments/assets/21429c11-2e54-4817-950a-be8859df097f" />
+  <img width="88" height="31" alt="kys" src="https://github.com/user-attachments/assets/1ab6ff58-e57d-4ade-99e2-8a1ec80768fa" />
+<img width="88" height="31" alt="greenwizard" src="https://github.com/user-attachments/assets/0eb43b2c-a0d1-42f1-989e-32a4a4f7e669" />
 <img width="88" height="31" alt="a10" src="https://github.com/user-attachments/assets/ce240bc3-5271-4a5d-8122-5004fbd242d8" />
 <img width="88" height="31" alt="2" src="https://github.com/user-attachments/assets/281f06aa-62dd-4b4e-9f03-835b575d38c2" />
+  <img width="88" height="31" alt="zombiebrains" src="https://github.com/user-attachments/assets/3be9472f-fe7f-4fdd-9788-eb72d7b2041d" />
+<img width="88" height="31" alt="getautismtoday" src="https://github.com/user-attachments/assets/9b51b7a7-2869-49a3-a7c8-4ee937fb1fd0" />
+
 <img width="88" height="31" alt="kris_where_tf_are_we" src="https://github.com/user-attachments/assets/7d03c316-8648-4c7d-b1e0-fdb9fe43b786" />
 <img width="88" height="31" alt="virusalert" src="https://github.com/user-attachments/assets/bebc2ad2-4082-4497-b69c-e2697b34e9dc" />
 <img width="88" height="31" alt="tumblr_ou69gmb2xM1wvu485o9_100" src="https://github.com/user-attachments/assets/e4e21f48-947a-4d44-9074-cab4c8b91e5d" />
