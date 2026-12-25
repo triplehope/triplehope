@@ -1,8 +1,5 @@
-<p align="center"> <img width="150" height="20" alt="x44" src="https://github.com/user-attachments/assets/41fb2b31-ae46-442d-ac07-457560a43bb6" /> <img width="150" height="20" alt="stardew_valley___blinkie_by_milo_html_dfrel7t" src="https://github.com/user-attachments/assets/67c42046-22a4-4b73-9e68-9f138ab9f4f2" /><img width="150" height="20" alt="x39" src="https://github.com/user-attachments/assets/af51cf52-b313-416c-b7d7-bd97383e7df0" />
-<img width="150" height="20" alt="u8mzCzd" src="https://github.com/user-attachments/assets/233b3309-05c8-4c3c-aa6d-0502ab649112" />
+
 <img width="150" height="20" alt="5PpctCo" src="https://github.com/user-attachments/assets/78d981a0-1bfc-4e16-9dd8-d1c042b8236a" />
-<img width="150" height="20" alt="tumblr_f90b585760bacf12a05b6cf917a3c904_e62717a1_250" src="https://github.com/user-attachments/assets/1704eeac-ea23-437c-9cc4-44054b6181b4" />
-<img width="150" height="20" alt="yeehaw" src="https://github.com/user-attachments/assets/e4a6dfe9-e94f-4e43-8135-9b78fad858f6" />
 <img width="150" height="20" alt="imgsrcblinkie" src="https://github.com/user-attachments/assets/585d4ec3-9f41-46f6-b705-cf02dfd91806" />
   <img width="150" height="20" alt="1f72f1c0" src="https://github.com/user-attachments/assets/704ae90e-5581-4d71-9c3e-3b0f06f91a3e" />
 <img width="150" height="20" alt="b0816e45" src="https://github.com/user-attachments/assets/25565b41-c973-40d9-ae9e-0d9eefd669b0" />
