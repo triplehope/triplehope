@@ -10,7 +10,7 @@
 <img width="99" height="56" alt="iwanas" src="https://github.com/user-attachments/assets/1748d0e3-21d1-4dac-bf1f-0fa491cb848c" />
 <img width="100" height="56" alt="burgers-making" src="https://github.com/user-attachments/assets/314847b7-e40a-4556-9335-c0c38cfd2390" />
 <img width="99" height="56" alt="tumblr_inline_pczl3a7cE21w5hr1w_500" src="https://github.com/user-attachments/assets/fda34b34-7bef-48fb-a65e-810f61fea4f4" />
-<img width="99" height="56" alt="12326321_original" src="https://github.com/user-attachments/assets/51f2081e-0089-4c77-a19d-e42eacb84f35" />
+<img width="99" height="56" alt="12326321_original" src="https://media.tenor.com/jQAH2T8TnW8AAAAj/lamprey-hole-4gou.gif" />
 <img width="99" height="56" alt="tumblr_c15d2341eb8eccc238df66ce88afee8e_9851fb15_100" src="https://github.com/user-attachments/assets/cecf1b65-b06c-4e92-ad69-660b9d8dbc70" />
 
 
