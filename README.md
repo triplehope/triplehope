@@ -10,15 +10,9 @@
 <img width="99" height="56" alt="iwanas" src="https://github.com/user-attachments/assets/1748d0e3-21d1-4dac-bf1f-0fa491cb848c" />
 <img width="100" height="56" alt="burgers-making" src="https://github.com/user-attachments/assets/314847b7-e40a-4556-9335-c0c38cfd2390" />
 <img width="99" height="56" alt="tumblr_inline_pczl3a7cE21w5hr1w_500" src="https://github.com/user-attachments/assets/fda34b34-7bef-48fb-a65e-810f61fea4f4" />
-<img width="99" height="56" alt="2a4c8e54_original" src="https://github.com/user-attachments/assets/157e7dcf-a2bc-4c84-957d-72904e185876" />
 <img width="99" height="56" alt="12326321_original" src="https://github.com/user-attachments/assets/51f2081e-0089-4c77-a19d-e42eacb84f35" />
-<img width="99" height="55" alt="464323536_by_gaphals-dc6nyx6" src="https://github.com/user-attachments/assets/8cc0989d-6eb4-420f-b005-856119ba84ec" />
-<img width="99" height="56" alt="tumblr_inline_pe6lvuaC0p1v11djx_1280" src="https://github.com/user-attachments/assets/77057ed4-6925-450a-8db9-96085b6aa9e9" />
-<img width="99" height="56" alt="tumblr_330e4bdb229e9987d048d4a6c5f89596_d110f08a_100" src="https://github.com/user-attachments/assets/bd1135b4-7d02-4e99-b689-05d8dd5ea056" />
 <img width="99" height="56" alt="tumblr_c15d2341eb8eccc238df66ce88afee8e_9851fb15_100" src="https://github.com/user-attachments/assets/cecf1b65-b06c-4e92-ad69-660b9d8dbc70" />
-<img width="99" height="56" alt="tumblr_9508f58058cebb97595fcfccf458ca25_0932d5b2_250" src="https://github.com/user-attachments/assets/503cf5a0-03fe-4255-ad4f-d231d5d19b52" /> </p>
 
-  
 
 
 <div align="center"> names triple. im interested in digital illustration, minerals and music especially music sang by coughing robots</div>
