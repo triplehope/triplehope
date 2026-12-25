@@ -1,8 +1,11 @@
-<div align="center"> <img width="498" height="279" alt="image" src="https://media1.tenor.com/m/nUayk3O-AIkAAAAd/the-3-utau-girls-%E3%83%87%E3%83%95%E3%82%A9%E5%AD%90.gif" />
-/p </div>
+<div align="center"> <img width="300" height="168" alt="image" src="https://media1.tenor.com/m/nUayk3O-AIkAAAAd/the-3-utau-girls-%E3%83%87%E3%83%95%E3%82%A9%E5%AD%90.gif" /> </div>
+<div align="left"> <h6> 約三分で、誰もしたことのない　新しい物見せれる </h6> </div>
+<div align="center"> <h6> 約三分で、キラキラの恋バナ　君をときめさせられる  </h6> </div>
+<div align="right"><h6> 約三分で、熱い情熱で君の胸を滾らせる  </h6> </div>
+<div align="center"><h6> 約三分で、君の生きてる時間さえ伸ばせるかもしれないでしょ！ </h6> </div>
 <div align="center"> <img width="150" height="20" alt="5PpctCo" src="https://github.com/user-attachments/assets/78d981a0-1bfc-4e16-9dd8-d1c042b8236a" />
 <img width="150" height="20" alt="imgsrcblinkie" src="https://github.com/user-attachments/assets/585d4ec3-9f41-46f6-b705-cf02dfd91806" />
-<img width="150" height="20" alt="tools" src="https://media.tenor.com/jQAH2T8TnW8AAAAj/lamprey-hole-4gou.gif" />
+<img width="150" height="20" alt="tools" src="https://blinkies.cafe/b/blinkiesCafe-kF.gif" />
 <img width="150" height="20" alt="glitch" src="https://github.com/user-attachments/assets/09092fde-5d25-42b5-933c-35ddd76c22b4" />
 </p> </div>
 
@@ -17,7 +20,7 @@
 
 
 
-<div align="center"> names triple. im interested in digital illustration, minerals and music especially music sang by coughing robots</div>
+<div align="center"> <mark> <h5> triple she/her. <a href="https://www.tumblr.com/hopairr">tumblr</a> <a href="https://pinterest.com/unhopingstash">pinterest</a> </h5> </mark> </div>
                                                                                                                    
 
 
