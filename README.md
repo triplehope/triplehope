@@ -1,3 +1,4 @@
+<img width="498" height="279" alt="image" src="https://github.com/user-attachments/assets/1cd4ef8f-cb38-4c37-a672-d80fa46772ac" />
 
 <img width="150" height="20" alt="5PpctCo" src="https://github.com/user-attachments/assets/78d981a0-1bfc-4e16-9dd8-d1c042b8236a" />
 <img width="150" height="20" alt="imgsrcblinkie" src="https://github.com/user-attachments/assets/585d4ec3-9f41-46f6-b705-cf02dfd91806" />
@@ -6,11 +7,12 @@
 </p>
 
 
+
 <img width="99" height="56" alt="b39" src="https://github.com/user-attachments/assets/e994cac5-b4b9-4485-b2ab-52670754ec66" />
 <img width="99" height="56" alt="iwanas" src="https://github.com/user-attachments/assets/1748d0e3-21d1-4dac-bf1f-0fa491cb848c" />
 <img width="100" height="56" alt="burgers-making" src="https://github.com/user-attachments/assets/314847b7-e40a-4556-9335-c0c38cfd2390" />
 <img width="99" height="56" alt="tumblr_inline_pczl3a7cE21w5hr1w_500" src="https://github.com/user-attachments/assets/fda34b34-7bef-48fb-a65e-810f61fea4f4" />
-<img width="99" height="56" alt="12326321_original" src="https://media.tenor.com/jQAH2T8TnW8AAAAj/lamprey-hole-4gou.gif" />
+<img width="98" height="56" alt="image" src="https://github.com/user-attachments/assets/128cc1ac-06be-477b-93bf-f8b57d2b7945" />
 <img width="99" height="56" alt="tumblr_c15d2341eb8eccc238df66ce88afee8e_9851fb15_100" src="https://github.com/user-attachments/assets/cecf1b65-b06c-4e92-ad69-660b9d8dbc70" />
 
 
